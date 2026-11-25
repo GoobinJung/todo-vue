@@ -4,6 +4,8 @@ A to-do list web application built with Vue 3. Users can create an account, sign
 
 Developed in Visual Studio Code using Vue's Composition API, Vue Router, and Axios. This repository contains the frontend; user accounts and task data are handled by a separate backend API.
 
+Postman was used to test backend API requests and inspect responses during development.
+
 ## Features
 
 - User registration, login, and logout
@@ -23,6 +25,7 @@ Developed in Visual Studio Code using Vue's Composition API, Vue Router, and Axi
 | Vite 4 | Development server and production builds |
 | JavaScript, HTML, CSS | Application logic, structure, and styling |
 | Visual Studio Code | Development environment |
+| Postman | Backend API request testing and response inspection |
 
 ## Getting Started
 
